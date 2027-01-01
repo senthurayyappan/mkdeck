@@ -34,7 +34,7 @@ jobs:
             echo "::error::RELEASE_PLEASE_TOKEN is not set. It is required so CI can run on the release pull request. The default GITHUB_TOKEN opens that pull request as github-actions[bot], and GitHub does not run workflows that token triggers."
             exit 1
           fi
-      - uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5.0.0
+      - uses: googleapis/release-please-action@27f1e904f8f8f51ba798e71484ab92895a74d0dc # v5.0.4
         id: release
         with:
           token: ${{ secrets.RELEASE_PLEASE_TOKEN }}
